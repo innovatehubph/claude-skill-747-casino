@@ -1,0 +1,7 @@
+{
+  "name": "747-casino-integration",
+  "description": "747 Live Casino API integration skill for chip loading and user verification",
+  "author": "Boss Marc",
+  "version": "1.0.0",
+  "repository": "https://github.com/bossmarc747/claude-skill-747-casino"
+}
